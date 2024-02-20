@@ -1,4 +1,6 @@
-Placeholder
+# Contents
+> See sidebar -->
+
 ## Context
 A technique, known as Cardiotocography (CTG), can be used to monitor the fetal heartbeat and the uterine contractions during pregnancy and labour. The interpretation of CTGs can be difficult, with healthcare professionals needing extensive training, to correctly determine the results of a CTG (whether the baby is at risk and proactive action needs to be taken for example). 
 
