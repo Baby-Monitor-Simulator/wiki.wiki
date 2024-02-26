@@ -2,7 +2,9 @@
 # Errors
 
 ## (1)
-`[The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'esnext', or 'system'.ts(1343)](https://stackoverflow.com/questions/69716191/the-import-meta-meta-property-is-only-allowed-when-the-module-option-is-e)`
+```bash
+[The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'esnext', or 'system'.ts(1343)](https://stackoverflow.com/questions/69716191/the-import-meta-meta-property-is-only-allowed-when-the-module-option-is-e)
+```
 
 VSCode related error. You can open _command pallete_ (ctrl+shift+p) and select: 
 
